@@ -56,23 +56,19 @@
 <body>
 
   <div class="container">
-
     <h1>Мой проект</h1>
-
     <div class="card">
       <h2>О проекте</h2>
       <p>
         Здесь напиши что делает твой проект.
       </p>
     </div>
-
     <div class="card">
       <h2>Цель проекта</h2>
       <p>
         Например: создать удобное приложение/игру/сайт.
       </p>
     </div>
-
     <div class="card">
       <h2>Технологии</h2>
       <ul>
@@ -81,22 +77,17 @@
         <li>JavaScript</li>
       </ul>
     </div>
-
     <div class="card">
       <h2>Скриншоты</h2>
-
       <img src="https://via.placeholder.com/800x400"
            alt="Скриншот проекта">
     </div>
-
     <div class="card">
       <h2>Ссылка на проект</h2>
-
       <a class="btn" href="#">
         Открыть проект
       </a>
     </div>
-
     <div class="card">
       <h2>Автор</h2>
       <p>Твоё имя</p>
